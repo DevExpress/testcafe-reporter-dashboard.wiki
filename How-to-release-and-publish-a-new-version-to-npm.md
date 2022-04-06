@@ -7,6 +7,6 @@
 * Check "This is a pre-release" if need
 * Click "Publish release"
 
-4. Fetch from upstream. Make sure that a new tag exists
+4. Fetch from upstream. Make sure that the current branch is master and a new tag exists.
 5. Log in to npm. If you are not in the DevExpress organization, ask TeamLead
 6. Launch the `npm run publish-please` command
