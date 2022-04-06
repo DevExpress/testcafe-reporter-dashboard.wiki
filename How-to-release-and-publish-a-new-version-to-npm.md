@@ -1,6 +1,6 @@
 0. Let the Team Lead know
 1. Refresh master locally
-2. Update version in package.json and package-lock.json (e.g. `v0.2.6-rc.1`)
+2. Update version in package.json and package-lock.json (e.g. `v0.2.6-rc.1`) and commit it.
 3. Add new tag with version number (e.g. `v0.2.6-rc.1`). For example, via GitHub:
 * Releases -> Draft new release
 * Type version number to the title textbox and create a tag via the `Choose a tag` drop-down box
